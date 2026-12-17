@@ -1,7 +1,13 @@
-import Image from "next/image";
+import { HeroSection } from "@/components/home/hero-section";
+
 
 export default function Home() {
   return (
-    <div>process.MONGO_DB</div>
+    <>
+      <main className="flex-1">
+        <HeroSection />
+      </main>
+
+    </>
   );
 }
